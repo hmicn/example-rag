@@ -3,9 +3,6 @@
 venv/
 env/
 
-# Base vectorielle (régénérée avec ingest.py)
-chroma_db/
-
 # Python
 __pycache__/
 *.py[cod]
@@ -20,3 +17,11 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Outils de qualité
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Journal de sécurité des garde-fous
+logs/
